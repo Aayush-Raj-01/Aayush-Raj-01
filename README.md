@@ -2,21 +2,23 @@
 <div align="center">
 
 <a href="https://github.com/Aayush-Raj-01">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:120000,25:450000,55:990000,100:ff1744&text=AAYUSH%20RAJ&fontColor=ffffff&fontSize=62&fontAlignY=37&desc=CAFFEINE%20IN.%20CHAOS%20OUT.%20(MOSTLY%20COMPILES)&descSize=16&descAlignY=59&animation=twinkling" alt="Aayush Raj Animated Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:120000,25:450000,55:990000,100:ff1744&text=AAYUSH%20RAJ&fontColor=ffffff&fontSize=62&fontAlignY=37&desc=BACKEND%20%C2%B7%20FULL-STACK%20%C2%B7%20AI%2FML%20ENGINEER&descSize=16&descAlignY=59&animation=twinkling" alt="Aayush Raj Animated Banner" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=780&lines=%3E+Booting+developer.brain...+%5BOK%5D;%3E+CSE+Undergrad+%7C+Backend+%2F+Full-Stack+%7C+AI%2FML;%3E+Professionally+turning+coffee+into+segfaults+%26+PRs;%3E+Works+on+my+machine%E2%84%A2+(please+don%27t+test+prod)" alt="Animated terminal status" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=780&lines=%3E+CSE+Undergrad+%7C+Backend%2C+Full-Stack+%26+Applied+AI;%3E+Building+Java%2FSpring+Boot%2C+Next.js%2C+FastAPI+%26+C%2B%2B+Systems;%3E+SIH+Finalist+%7C+2x+Hackathon+Winner+%7C+710%2B+Contributions;%3E+Clean+architecture+by+day%2C+debugging+mysteries+by+night" alt="Animated terminal status" />
 
 <br/>
 
+<a href="https://github.com/Aayush-Raj-01/Portfolio">
+  <img src="https://img.shields.io/badge/OPEN_TO-SWE_%2F_INTERNSHIPS-ff1744?style=for-the-badge&logo=github&logoColor=white&labelColor=160609" alt="Open to Software Engineering Roles" />
+</a>
 <a href="https://github.com/Aayush-Raj-01?tab=followers">
-  <img src="https://img.shields.io/github/followers/Aayush-Raj-01?style=for-the-badge&logo=github&label=FOLLOWERS&color=ff1744&labelColor=160609" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/followers/Aayush-Raj-01?style=for-the-badge&logo=github&label=FOLLOWERS&color=b71c1c&labelColor=160609" alt="GitHub followers" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=Aayush-Raj-01&style=for-the-badge&color=ff1744&label=STALKERS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=Aayush-Raj-01&style=for-the-badge&color=ff1744&label=PROFILE_VIEWS" alt="Profile views" />
 <a href="https://github.com/Aayush-Raj-01?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOS-CHAOS_ARCHIVE-ff1744?style=for-the-badge&logo=github&logoColor=white&labelColor=160609" alt="Explore repositories" />
+  <img src="https://img.shields.io/badge/REPOS-EXPLORE_WORK-160609?style=for-the-badge&logo=rocket&logoColor=ff334f&labelColor=160609" alt="Explore repositories" />
 </a>
-<img src="https://img.shields.io/badge/COFFEE_LEVEL-CRITICALLY_LOW-b71c1c?style=for-the-badge&logo=buymeacoffee&logoColor=white&labelColor=160609" alt="Coffee status" />
 
 <br/><br/>
 
@@ -32,29 +34,33 @@
 
 <table>
   <tr>
-    <td align="center" width="52%">
-      <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="100%" alt="Developer calmly typing next to fire" />
+    <td align="center" width="48%">
+      <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="100%" alt="Calm engineer handling production incident" />
       <br/>
-      <sub><b>Live webcam of me pushing to <code>main</code> on a Friday night.</b></sub>
+      <sub><b>Me staying calm during a live hackathon deployment.</b></sub>
     </td>
-    <td align="left" width="48%" valign="top">
-      <h3>🎮 Interactive Visitor Check-In</h3>
-      <p><i>Click your role below for a custom briefing (zero JavaScript, pure Markdown witchcraft):</i></p>
-      <details>
-        <summary><b>💼 I'm a Recruiter / Hiring Manager</b></summary>
-        <p>Welcome! I build real backend systems, AI pipelines, and native C/C++ tools. Below are verified projects, live contribution graphs, and hackathon wins. <i>(My 2 AM commit messages do not reflect my workplace professionalism. Usually.)</i></p>
+    <td align="left" width="52%" valign="top">
+      <h3>🧭 Interactive Quick-Briefing</h3>
+      <p><i>Short on time? Pick your view below (expandable):</i></p>
+      <details open>
+        <summary><b>💼 Recruiter / Hiring Manager Snapshot (Read First)</b></summary>
+        <ul>
+          <li><b>Focus:</b> Backend (Java / Spring Boot / FastAPI), Full-Stack (Next.js / PostgreSQL), Applied AI & Systems (C/C++).</li>
+          <li><b>Track Record:</b> SIH Finalist, Cybersecurity Quiz Winner, 2× Hackathon Winner, 660+ commits in the past year.</li>
+          <li><b>Best Code to Inspect:</b> <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">TraceTime (C/C++)</a> · <a href="https://github.com/Aayush-Raj-01/Annoyie">Annoyie (Spring Boot)</a> · <a href="https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail">GenAI Social Studio</a> · <a href="https://github.com/Aayush-Raj-01/AutoCua">AutoCua</a></li>
+        </ul>
       </details>
       <details>
-        <summary><b>🧑‍💻 I'm a Fellow Dev Auditing This Code</b></summary>
-        <p>Please skip the older repos from when I thought <code>try { everything } catch (Exception e) {}</code> was error handling. Look at <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">Desktop-digital-wellbeing</a> or <a href="https://github.com/Aayush-Raj-01/Annoyie">Annoyie</a> instead!</p>
+        <summary><b>🧑‍💻 Fellow Engineer Auditing Code</b></summary>
+        <p>Start with <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">Desktop-digital-wellbeing</a> (WinAPI + SQLite) or <a href="https://github.com/Aayush-Raj-01/Annoyie">Annoyie</a>. Feel free to skip my earliest 2023 practice scripts!</p>
       </details>
       <details>
-        <summary><b>⚡ I Need a Hackathon Teammate</b></summary>
-        <p>Say less. I'll architect the Spring Boot / FastAPI backend, wire the AI model, and keep everyone alive at 3 AM. Just supply iced coffee and forgive my CSS.</p>
+        <summary><b>⚡ Hackathon Teammate</b></summary>
+        <p>I own the Spring Boot / FastAPI backend, wire the AI pipeline, and keep deployments alive under deadline pressure. Bring iced coffee.</p>
       </details>
       <details>
-        <summary><b>🦖 I Clicked Here Completely By Accident</b></summary>
-        <p><img src="https://media.giphy.com/media/9J7tdYltWyXIY/giphy.gif" width="240" alt="Confused John Travolta offline dino" /><br/><sub>Same energy as debugging DNS without Wi-Fi. Feel free to drop a ⭐ anyway!</sub></p>
+        <summary><b>🦖 Just Exploring GitHub</b></summary>
+        <p><img src="https://media.giphy.com/media/9J7tdYltWyXIY/giphy.gif" width="230" alt="Confused John Travolta offline dino" /><br/><sub>Welcome! Check out the interactive arcade & telemetry graphs below.</sub></p>
       </details>
     </td>
   </tr>
@@ -65,39 +71,39 @@
 </div>
 
 <a name="identity"></a>
-## `01 / SYSTEM IDENTITY (UNFILTERED EDITION)`
+## `01 / SYSTEM IDENTITY`
 
 <img align="right" width="34%" src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" alt="Orange kitten reading Java Spring code on MacBook" />
 
 ```java
-public class AayushRaj extends CaffeineConsumer {
+public class AayushRaj extends SoftwareEngineer {
 
-    String role = "CSE Undergraduate";
-    String alias = "Professional Bug Negotiator";
+    String education = "B.Tech CSE Undergraduate";
+    String targetRoles = "Backend / Full-Stack / AI";
 
-    String[] domains = {
+    String[] coreStrengths = {
         "Backend (Java / Spring / FastAPI)",
         "Full-Stack (Next.js / PostgreSQL)",
-        "Applied AI & Computer-Use Agents"
+        "Systems & AI (C++ / PyTorch / Agents)"
     };
 
-    String[] dailyLoop = {
-        "Write clean architecture",
-        "Spend 4 hours centering a <div>",
-        "Delete 1 stray semicolon -> fixed"
+    String[] dailyWorkflow = {
+        "Design clean APIs & data models",
+        "Profile latency & fix edge cases",
+        "Negotiate politely with CSS"
     };
 
-    boolean worksOnMyMachine = true;
-    String motto = "Build. Break. Blame cache.";
+    boolean openToWork = true;
+    String motto = "Ship reliably. Measure. Iterate.";
 }
 ```
 
 <br clear="right"/>
 
-- ☕ **Fuel-to-Code Ratio:** Turning questionable amounts of coffee into Spring Boot APIs, Next.js UIs, and C++ utilities.
-- 🧠 **Brain Bandwidth:** Splitting threads between DSA, backend system design, and making AI models behave in production.
-- 🐾 **Pair Programmer:** Literally that orange kitten above inspecting my `JdbcTemplate` boilerplate at 2:00 AM.
-- 🎯 **Core Philosophy:** Learning by shipping real, breakable software instead of hoarding 47 half-watched playlists.
+- 🚀 **What I Build:** Production-minded REST APIs (`Spring Boot`, `FastAPI`), responsive web apps (`Next.js`, `React`), AI agent pipelines, and lightweight native desktop software (`C/C++`, `WinAPI`, `SQLite`).
+- 🧠 **Engineering Mindset:** Strong foundation in Data Structures & Algorithms, relational data modeling (`PostgreSQL`, `SQLite`), and system performance.
+- 🐾 **Pair Programmer:** That orange kitten strictly enforcing Spring Boot code reviews above.
+- 🎯 **Execution:** I learn fastest by shipping end-to-end projects and stress-testing them in hackathons.
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=pulse&height=42&color=0:120000,50:990000,100:ff1744" alt="Animated pulse divider" />
@@ -147,50 +153,50 @@ public class AayushRaj extends CaffeineConsumer {
 </div>
 
 <a name="projects"></a>
-## `03 / DEPLOYED PROJECTS (AND WHAT ACTUALLY HAPPENED)`
+## `03 / FEATURED ENGINEERING PROJECTS`
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🎨 <a href="https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail">GENAI SOCIAL STUDIO</a></h3>
-      <p>An AI-powered social content pipeline fusing image understanding, OCR, and language models so you never stare at a blank caption box again.</p>
+      <p>End-to-end multimodal content pipeline combining vision-language understanding, OCR extraction, and LLM generation behind an async FastAPI + Next.js interface.</p>
       <b>STACK:</b> <code>Next.js</code> <code>FastAPI</code> <code>Python</code> <code>Florence-2</code> <code>EasyOCR</code> <code>Qwen</code>
       <br/><br/>
       <details>
-        <summary>🕵️ <b>Click for Behind-the-Scenes Lore</b></summary>
-        <p><i>"How hard can gluing 3 AI models + OCR together be?"</i> — Famous last words before my RAM begged for mercy.</p>
+        <summary>🕵️ <b>Architecture & Behind-the-Scenes Lore</b></summary>
+        <p><b>Highlights:</b> Decoupled inference endpoints, structured prompt chaining across vision/OCR/text stages, and a responsive UI.<br/><i>Lore: "How hard can gluing 3 AI models + OCR together be?" — Famous last words before my RAM begged for mercy.</i></p>
       </details>
     </td>
     <td width="50%" valign="top">
-      <h3>🏫 <a href="https://github.com/Aayush-Raj-01/Annoyie">ANNOYIE</a></h3>
-      <p>A campus community platform featuring authentication, topic-based rooms, and a student marketplace built to survive real student chaos.</p>
-      <b>STACK:</b> <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code>
+      <h3>🏫 <a href="https://github.com/Aayush-Raj-01/Annoyie">ANNOYIE — CAMPUS PLATFORM</a></h3>
+      <p>Full-stack student community & campus marketplace built with modular REST services, secure authentication, topic-based discussion rooms, and PostgreSQL persistence.</p>
+      <b>STACK:</b> <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code> <code>REST API</code>
       <br/><br/>
       <details>
-        <summary>🕵️ <b>Click for Behind-the-Scenes Lore</b></summary>
-        <p>Named <b>Annoyie</b> because testing auth JWT tokens and CORS headers at 1 AM genuinely annoyed me.</p>
+        <summary>🕵️ <b>Architecture & Behind-the-Scenes Lore</b></summary>
+        <p><b>Highlights:</b> Layered Spring Boot backend, relational schema design, and clean frontend state flow.<br/><i>Lore: Named <b>Annoyie</b> because debugging JWT + CORS rules at 1 AM genuinely annoyed me.</i></p>
       </details>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⏱️ <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">TRACETIME (Desktop Digital Wellbeing)</a></h3>
-      <p>A lightweight Windows usage tracker powered by native process monitoring and local SQLite telemetry — zero bloat, pure speed.</p>
+      <h3>⏱️ <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">TRACETIME (5⭐ Native Windows App)</a></h3>
+      <p>Zero-bloat native desktop digital wellbeing & usage tracker built with direct WinAPI foreground-window hooks and embedded SQLite telemetry.</p>
       <b>STACK:</b> <code>C</code> <code>C++</code> <code>WinAPI</code> <code>SQLite</code>
       <br/><br/>
       <details>
-        <summary>🕵️ <b>Click for Behind-the-Scenes Lore</b></summary>
-        <p>Built it to cure my screen addiction. Ended up spending 40 hours watching VS Code and WinAPI telemetry instead. Task failed successfully ⭐5.</p>
+        <summary>🕵️ <b>Architecture & Behind-the-Scenes Lore</b></summary>
+        <p><b>Highlights:</b> Minimal CPU/memory footprint, local-first privacy, and packaged Windows installer releases.<br/><i>Lore: Built it to reduce screen time; accidentally spent 40 hours watching WinAPI telemetry instead.</i></p>
       </details>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://github.com/Aayush-Raj-01/AutoCua">AUTOCUA</a> & <a href="https://github.com/Aayush-Raj-01/SignalZero">SIGNALZERO</a></h3>
-      <p>Exploring computer-use agents that see, click, type, and code across platforms alongside Java systems like SignalZero and self-hosted utilities (<a href="https://github.com/Aayush-Raj-01/omni-tools">omni-tools</a>).</p>
-      <b>FOCUS:</b> <code>Java</code> <code>CUA Agents</code> <code>DSA</code> <code>Systems</code>
+      <h3>🤖 <a href="https://github.com/Aayush-Raj-01/AutoCua">AUTOCUA</a> · <a href="https://github.com/Aayush-Raj-01/SignalZero">SIGNALZERO</a> · <a href="https://github.com/Aayush-Raj-01/omni-tools">OMNI-TOOLS</a></h3>
+      <p>Cross-platform Computer-Use AI agent (<a href="https://github.com/Aayush-Raj-01/AutoCua">AutoCua</a>), Java backend systems (<a href="https://github.com/Aayush-Raj-01/SignalZero">SignalZero</a>), and self-hosted browser utilities (<a href="https://github.com/Aayush-Raj-01/omni-tools">omni-tools</a>).</p>
+      <b>FOCUS:</b> <code>Java</code> <code>TypeScript</code> <code>AI Agents</code> <code>DSA</code>
       <br/><br/>
       <details>
-        <summary>🕵️ <b>Click for Behind-the-Scenes Lore</b></summary>
-        <p>Yes, I built an AI agent that clicks buttons for me because clicking buttons myself felt too manual.</p>
+        <summary>🕵️ <b>Architecture & Behind-the-Scenes Lore</b></summary>
+        <p><b>Highlights:</b> UI-perception automation across OS/browser targets plus modular TypeScript utilities.<br/><i>Lore: Built an AI agent to click buttons for me because clicking manually felt inefficient.</i></p>
       </details>
     </td>
   </tr>
@@ -342,29 +348,29 @@ pie showData
     <td align="center" width="25%">
       <h3>⚡</h3>
       <b>QUICKDRAW</b><br/>
-      <sub>Closed Issue Speedrun</sub>
+      <sub>Fast Issue Triage</sub>
     </td>
     <td align="center" width="25%">
-      <h3>🎲</h3>
+      <h3>🚀</h3>
       <b>YOLO</b><br/>
-      <sub>Merged Without Review</sub>
+      <sub>Rapid Shipper Badge</sub>
     </td>
     <td align="center" width="25%">
       <h3>🔥</h3>
       <b>710+ COMMITS</b><br/>
-      <sub>Keyboard Abuse Rank S</sub>
+      <sub>High Output Rank S</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
       <h3>☕</h3>
-      <b>ESPRESSO BLOOD</b><br/>
-      <sub>999+ Cups Consumed</sub>
+      <b>CAFFEINE +99</b><br/>
+      <sub>999+ Cups Brewed</sub>
     </td>
     <td align="center" width="25%">
       <h3>🌙</h3>
-      <b>2 AM GREMLIN</b><br/>
-      <sub>Peak Commit Hours</sub>
+      <b>NIGHT OWL</b><br/>
+      <sub>Peak IST Focus</sub>
     </td>
     <td align="center" width="25%">
       <h3>🎨</h3>
@@ -373,45 +379,45 @@ pie showData
     </td>
     <td align="center" width="25%">
       <h3>🐛</h3>
-      <b>1-CHAR FIX</b><br/>
-      <sub>Stray Semicolon Slayer</sub>
+      <b>BUG SLAYER</b><br/>
+      <sub>1-Char Fix Specialist</sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://img.shields.io/badge/68_TABS-STILL_OPEN-160609?style=flat-square&logo=googlechrome&logoColor=ff334f" alt="68 Chrome tabs open" />
-<img src="https://img.shields.io/badge/STACKOVERFLOW-VIP_MEMBER-b71c1c?style=flat-square&logo=stackoverflow&logoColor=white" alt="StackOverflow VIP" />
-<img src="https://img.shields.io/badge/LOCALHOST-WORKS_ON_MY_PC-160609?style=flat-square&logo=docker&logoColor=ff334f" alt="Works on my machine" />
-<img src="https://img.shields.io/badge/GIT_PUSH---FORCE_SURVIVOR-ff1744?style=flat-square&logo=git&logoColor=white" alt="Git push force survivor" />
-<img src="https://img.shields.io/badge/DEBUGGER-CONSOLE.LOG()-160609?style=flat-square&logo=javascript&logoColor=ff334f" alt="Console.log debugger" />
+<img src="https://img.shields.io/badge/JAVA_%26_SPRING-BACKEND_CORE-160609?style=flat-square&logo=spring&logoColor=ff334f" alt="Java and Spring backend" />
+<img src="https://img.shields.io/badge/C%2B%2B_%26_WINAPI-SYSTEMS_BUILDER-b71c1c?style=flat-square&logo=cplusplus&logoColor=white" alt="C++ systems builder" />
+<img src="https://img.shields.io/badge/APPLIED_AI-FLORENCE_2_%2B_QWEN-160609?style=flat-square&logo=pytorch&logoColor=ff334f" alt="Applied AI" />
+<img src="https://img.shields.io/badge/FULL_STACK-NEXT.JS_%2B_POSTGRES-ff1744?style=flat-square&logo=nextdotjs&logoColor=white" alt="Full stack" />
+<img src="https://img.shields.io/badge/68_TABS-RESEARCH_MODE-160609?style=flat-square&logo=googlechrome&logoColor=ff334f" alt="68 Chrome tabs" />
 <br/>
-<img src="https://img.shields.io/badge/DARK_MODE-MANDATORY-160609?style=flat-square&logo=github&logoColor=ff334f" alt="Dark mode only" />
-<img src="https://img.shields.io/badge/SLEEP_SCHEDULE-404_NOT_FOUND-b71c1c?style=flat-square&logo=linux&logoColor=white" alt="Sleep 404" />
-<img src="https://img.shields.io/badge/RAM_USAGE-97%25_CHROMIUM-160609?style=flat-square&logo=intellijidea&logoColor=ff334f" alt="RAM usage" />
-<img src="https://img.shields.io/badge/PROD_HOTFIX-3_AM_SPECIAL-ff1744?style=flat-square&logo=springboot&logoColor=white" alt="3 AM hotfix" />
-<img src="https://img.shields.io/badge/CAFFEINE-NO_LIMITS-160609?style=flat-square&logo=buymeacoffee&logoColor=ff334f" alt="Caffeine no limits" />
+<img src="https://img.shields.io/badge/DSA_GRIND-LEETCODE_%2B_CODEWARS-160609?style=flat-square&logo=codewars&logoColor=ff334f" alt="DSA practice" />
+<img src="https://img.shields.io/badge/DOCKER-CONTAINER_READY-b71c1c?style=flat-square&logo=docker&logoColor=white" alt="Docker ready" />
+<img src="https://img.shields.io/badge/CLEAN_ARCH-LAYERED_APIS-160609?style=flat-square&logo=openjdk&logoColor=ff334f" alt="Clean architecture" />
+<img src="https://img.shields.io/badge/DEMO_DAY-SHIPPED_ON_TIME-ff1744?style=flat-square&logo=rocket&logoColor=white" alt="Shipped on time" />
+<img src="https://img.shields.io/badge/COFFEE-FUELED_ENGINEER-160609?style=flat-square&logo=buymeacoffee&logoColor=ff334f" alt="Coffee fueled" />
 
 <br/><br/>
 
 <details>
-  <summary><b>📜 Expand Full Side-Quest Log (10/12 Micro-Milestones Unlocked)</b></summary>
+  <summary><b>📜 Expand Engineering & Side-Quest Log (10/12 Milestones Unlocked)</b></summary>
   <br/>
   <div align="left">
 
-- [x] **First `Hello World`:** Thought I was ready to build an OS the next week.
-- [x] **LeetHub Grinder:** Pushed `LeepCode-Problems` (yes, keeping the typo forever as a badge of honor).
-- [x] **Native C/C++ WinAPI Survivor:** Built TraceTime without summoning a Blue Screen of Death.
-- [x] **AI Plumber:** Chained Florence-2, EasyOCR, and Qwen without melting the GPU.
-- [x] **CORS Whisperer:** Fixed a 3-hour bug caused by a single trailing `/` in an API URL.
-- [x] **Hackathon Carry:** Demo worked smoothly 4 minutes before judging after failing all night.
-- [x] **Docker Illusionist:** "It runs in my container" is now legally admissible.
-- [x] **Commit Poet:** Wrote `fix: final` followed by 9 more `fix: final2` commits.
+- [x] **SIH Finalist:** Shipped under national-level Smart India Hackathon pressure.
+- [x] **2× Internal Hackathon Winner & Cybersecurity Quiz Winner:** Proven speed + security fundamentals.
+- [x] **Native C/C++ WinAPI Survivor:** Built TraceTime (`5⭐`) with direct OS process monitoring and SQLite storage.
+- [x] **AI Pipeline Integrator:** Chained Florence-2, EasyOCR, and Qwen inside a FastAPI + Next.js app.
+- [x] **Full-Stack Architect:** Designed Spring Boot + PostgreSQL auth & marketplace flows for Annoyie.
+- [x] **Automation Builder:** Created AutoCua to drive multi-platform UI workflows with vision agents.
+- [x] **LeetHub & Codewars Grinder:** Consistent problem-solving across C++, Java, and JavaScript.
+- [x] **CORS Whisperer:** Tracked down a 3-hour bug caused by a single trailing `/`.
+- [x] **Docker Practitioner:** Eliminated "works on my machine" surprises with reproducible environments.
 - [x] **Dark Mode Purist:** Light mode users scare me.
-- [x] **Zero-Click Automation:** Built AutoCua because clicking buttons manually felt inefficient.
-- [ ] **Go to Sleep Before 1 AM:** Still in beta testing.
-- [ ] **Read Documentation Before Coding:** Wontfix.
+- [ ] **Go to Sleep Before 1 AM:** Still in active optimization.
+- [ ] **Stop Opening 68 Chrome Tabs:** Will not fix.
 
   </div>
 </details>
@@ -474,21 +480,31 @@ pie showData
 
 <div align="center">
 
+<a href="https://github.com/Aayush-Raj-01/Portfolio">
+  <img src="https://img.shields.io/badge/PORTFOLIO-VIEW_REPO-FF1744?style=for-the-badge&logo=rocket&logoColor=white&labelColor=160609" alt="Portfolio repository" />
+</a>
 <a href="https://github.com/Aayush-Raj-01">
-  <img src="https://img.shields.io/badge/GITHUB-FOLLOW_THE_CHAOS-FF1744?style=for-the-badge&logo=github&logoColor=white&labelColor=160609" alt="GitHub profile" />
+  <img src="https://img.shields.io/badge/GITHUB-AAYUSH--RAJ--01-160609?style=for-the-badge&logo=github&logoColor=white&labelColor=160609" alt="GitHub profile" />
 </a>
 <a href="https://github.com/Aayush-Raj-01?tab=repositories">
-  <img src="https://img.shields.io/badge/REPOS-STAR_SOMETHING-160609?style=for-the-badge&logo=starship&logoColor=ff334f&labelColor=160609" alt="Star a repository" />
+  <img src="https://img.shields.io/badge/REPOS-ALL_PROJECTS-b71c1c?style=for-the-badge&logo=starship&logoColor=white&labelColor=160609" alt="All repositories" />
 </a>
 <a href="#top">
-  <img src="https://img.shields.io/badge/BACK_TO_TOP-TELEPORT-b71c1c?style=for-the-badge&logo=rocket&logoColor=white&labelColor=160609" alt="Back to top" />
+  <img src="https://img.shields.io/badge/BACK_TO_TOP-TELEPORT-160609?style=for-the-badge&logo=github&logoColor=ff334f&labelColor=160609" alt="Back to top" />
 </a>
 
-<!-- Add your real LinkedIn, X, or email links below whenever ready! -->
+<!-- Optional: Add your LinkedIn, Resume PDF, or Email badge here:
+<a href="mailto:your-email@example.com">
+  <img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-ff1744?style=for-the-badge&logo=gmail&logoColor=white&labelColor=160609" alt="Email" />
+</a>
+<a href="https://linkedin.com/in/your-handle">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-160609?style=for-the-badge&logo=linkedin&logoColor=ff334f&labelColor=160609" alt="LinkedIn" />
+</a>
+-->
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=680&lines=Stay+curious.+Ship+fearlessly.+Hydrate+occasionally.;git+commit+-m+%22trust+the+process%22;System.out.println(%22Thanks+for+visiting!%22)%3B;404+Sleep+Not+Found.+Keep+shipping." alt="Animated closing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=700&lines=Open+to+Backend+%2F+Full-Stack+%2F+AI-ML+Internships+%26+SWE+Roles.;Stay+curious.+Ship+reliably.+Measure+everything.;System.out.println(%22Thanks+for+visiting+my+profile!%22)%3B" alt="Animated closing terminal" />
 
 <br/><br/>
 
