@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 \<a href="[https://github.com/Aayush-Raj-01](https://github.com/Aayush-Raj-01)">
 &#x20; \<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=240&color=0:120000,25:450000,55:990000,100\:ff1744&text=AAYUSH%20RAJ&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=16&descAlignY=60&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&height=240\&color=0:120000,25:450000,55:990000,100\:ff1744\&text=AAYUSH%20RAJ\&fontColor=ffffff\&fontSize=64\&fontAlignY=38\&desc=ENGINEERING%20IDEAS%20INTO%20REALITY\&descSize=16\&descAlignY=60\&animation=twinkling)" alt="Aayush Raj" />
