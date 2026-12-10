@@ -5,7 +5,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:120000,25:450000,55:990000,100:ff1744&text=AAYUSH%20RAJ&fontColor=ffffff&fontSize=62&fontAlignY=37&desc=CAFFEINE%20IN.%20CHAOS%20OUT.%20(MOSTLY%20COMPILES)&descSize=16&descAlignY=59&animation=twinkling" alt="Aayush Raj Animated Banner" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=1800&pause=650&color=FF334F&center=true&vCenter=true&width=780&lines=%3E+Booting+developer.brain...+%5BOK%5D;%3E+CSE+Undergrad+%7C+Backend+%2F+Full-Stack+%7C+AI%2FML;%3E+Professionally+turning+coffee+into+segfaults+%26+PRs;%3E+Works+on+my+machine%E2%84%A2+(please+don%27t+test+prod);%3E+Zero+.yml+workflows+harmed+in+this+README." alt="Animated terminal status" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=780&lines=%3E+Booting+developer.brain...+%5BOK%5D;%3E+CSE+Undergrad+%7C+Backend+%2F+Full-Stack+%7C+AI%2FML;%3E+Professionally+turning+coffee+into+segfaults+%26+PRs;%3E+Works+on+my+machine%E2%84%A2+(please+don%27t+test+prod)" alt="Animated terminal status" />
 
 <br/>
 
@@ -25,8 +25,8 @@
 <a href="#projects"><img src="https://img.shields.io/badge/03_PROJECTS-160609?style=flat-square&logo=rocket&logoColor=ff334f" alt="Projects" /></a>
 <a href="#motion-graphs"><img src="https://img.shields.io/badge/04_MOTION_GRAPHS-160609?style=flat-square&logo=chartdotjs&logoColor=ff334f" alt="Motion Graphs" /></a>
 <a href="#dev-telemetry"><img src="https://img.shields.io/badge/05_BRAIN_TELEMETRY-160609?style=flat-square&logo=mermaid&logoColor=ff334f" alt="Brain Telemetry" /></a>
-<a href="#achievements"><img src="https://img.shields.io/badge/06_TROPHIES-160609?style=flat-square&logo=trophy&logoColor=ff334f" alt="Achievements" /></a>
-<a href="#arcade"><img src="https://img.shields.io/badge/07_PLAYGROUND-ff1744?style=flat-square&logo=gamepad&logoColor=white" alt="Interactive Playground" /></a>
+<a href="#achievements"><img src="https://img.shields.io/badge/06_TROPHIES-160609?style=flat-square&logo=codewars&logoColor=ff334f" alt="Achievements" /></a>
+<a href="#arcade"><img src="https://img.shields.io/badge/07_PLAYGROUND-ff1744?style=flat-square&logo=steam&logoColor=white" alt="Interactive Playground" /></a>
 
 <br/><br/>
 
@@ -67,29 +67,28 @@
 <a name="identity"></a>
 ## `01 / SYSTEM IDENTITY (UNFILTERED EDITION)`
 
-<img align="right" width="38%" src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" alt="Orange kitten reading Java Spring code on MacBook" />
+<img align="right" width="34%" src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" alt="Orange kitten reading Java Spring code on MacBook" />
 
 ```java
-public class AayushRaj extends CaffeineConsumer implements SleepOptional {
+public class AayushRaj extends CaffeineConsumer {
 
     String role = "CSE Undergraduate";
-    String reality = "Full-Stack + AI/ML + Professional Bug Negotiator";
+    String alias = "Professional Bug Negotiator";
 
-    String[] officialDomains = {
-        "Backend Engineering (Java / Spring Boot / FastAPI)",
-        "Full-Stack Development (Next.js / React / PostgreSQL)",
+    String[] domains = {
+        "Backend (Java / Spring / FastAPI)",
+        "Full-Stack (Next.js / PostgreSQL)",
         "Applied AI & Computer-Use Agents"
     };
 
-    String[] actualDailyRoutine = {
+    String[] dailyLoop = {
         "Write clean architecture",
         "Spend 4 hours centering a <div>",
-        "Fix bug by deleting 1 semicolon I didn't mean to add",
-        "Repeat"
+        "Delete 1 stray semicolon -> fixed"
     };
 
     boolean worksOnMyMachine = true;
-    String shipPolicy = "Build. Break. Blame cache. Debug. Repeat.";
+    String motto = "Build. Break. Blame cache.";
 }
 ```
 
@@ -206,7 +205,7 @@ public class AayushRaj extends CaffeineConsumer implements SleepOptional {
 
 <div align="center">
 
-<p><i>100% live endpoints — zero <code>.yml</code> workflows, zero manual refreshes, pure real-time SVG telemetry.</i></p>
+<p><i>Live GitHub stats, commit waveform, and questionable late-night coding hours.</i></p>
 
 <a href="https://github.com/Aayush-Raj-01">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=Aayush-Raj-01&show_icons=true&hide_border=true&rank_icon=github&bg_color=130609&title_color=ff334f&icon_color=ff1744&text_color=ffffff" alt="Live GitHub Stats" />
@@ -331,6 +330,94 @@ pie showData
 
 <br/>
 
+### 🎖️ MINI TROPHY CABINET & MICRO-ACHIEVEMENTS
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>🦈</h3>
+      <b>PULL SHARK</b><br/>
+      <sub>GitHub Trophy</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>⚡</h3>
+      <b>QUICKDRAW</b><br/>
+      <sub>Closed Issue Speedrun</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🎲</h3>
+      <b>YOLO</b><br/>
+      <sub>Merged Without Review</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🔥</h3>
+      <b>710+ COMMITS</b><br/>
+      <sub>Keyboard Abuse Rank S</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <h3>☕</h3>
+      <b>ESPRESSO BLOOD</b><br/>
+      <sub>999+ Cups Consumed</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🌙</h3>
+      <b>2 AM GREMLIN</b><br/>
+      <sub>Peak Commit Hours</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🎨</h3>
+      <b>DIV CENTERED</b><br/>
+      <sub>Only Cost 4 Hours</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🐛</h3>
+      <b>1-CHAR FIX</b><br/>
+      <sub>Stray Semicolon Slayer</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="https://img.shields.io/badge/68_TABS-STILL_OPEN-160609?style=flat-square&logo=googlechrome&logoColor=ff334f" alt="68 Chrome tabs open" />
+<img src="https://img.shields.io/badge/STACKOVERFLOW-VIP_MEMBER-b71c1c?style=flat-square&logo=stackoverflow&logoColor=white" alt="StackOverflow VIP" />
+<img src="https://img.shields.io/badge/LOCALHOST-WORKS_ON_MY_PC-160609?style=flat-square&logo=docker&logoColor=ff334f" alt="Works on my machine" />
+<img src="https://img.shields.io/badge/GIT_PUSH---FORCE_SURVIVOR-ff1744?style=flat-square&logo=git&logoColor=white" alt="Git push force survivor" />
+<img src="https://img.shields.io/badge/DEBUGGER-CONSOLE.LOG()-160609?style=flat-square&logo=javascript&logoColor=ff334f" alt="Console.log debugger" />
+<br/>
+<img src="https://img.shields.io/badge/DARK_MODE-MANDATORY-160609?style=flat-square&logo=github&logoColor=ff334f" alt="Dark mode only" />
+<img src="https://img.shields.io/badge/SLEEP_SCHEDULE-404_NOT_FOUND-b71c1c?style=flat-square&logo=linux&logoColor=white" alt="Sleep 404" />
+<img src="https://img.shields.io/badge/RAM_USAGE-97%25_CHROMIUM-160609?style=flat-square&logo=intellijidea&logoColor=ff334f" alt="RAM usage" />
+<img src="https://img.shields.io/badge/PROD_HOTFIX-3_AM_SPECIAL-ff1744?style=flat-square&logo=springboot&logoColor=white" alt="3 AM hotfix" />
+<img src="https://img.shields.io/badge/CAFFEINE-NO_LIMITS-160609?style=flat-square&logo=buymeacoffee&logoColor=ff334f" alt="Caffeine no limits" />
+
+<br/><br/>
+
+<details>
+  <summary><b>📜 Expand Full Side-Quest Log (10/12 Micro-Milestones Unlocked)</b></summary>
+  <br/>
+  <div align="left">
+
+- [x] **First `Hello World`:** Thought I was ready to build an OS the next week.
+- [x] **LeetHub Grinder:** Pushed `LeepCode-Problems` (yes, keeping the typo forever as a badge of honor).
+- [x] **Native C/C++ WinAPI Survivor:** Built TraceTime without summoning a Blue Screen of Death.
+- [x] **AI Plumber:** Chained Florence-2, EasyOCR, and Qwen without melting the GPU.
+- [x] **CORS Whisperer:** Fixed a 3-hour bug caused by a single trailing `/` in an API URL.
+- [x] **Hackathon Carry:** Demo worked smoothly 4 minutes before judging after failing all night.
+- [x] **Docker Illusionist:** "It runs in my container" is now legally admissible.
+- [x] **Commit Poet:** Wrote `fix: final` followed by 9 more `fix: final2` commits.
+- [x] **Dark Mode Purist:** Light mode users scare me.
+- [x] **Zero-Click Automation:** Built AutoCua because clicking buttons manually felt inefficient.
+- [ ] **Go to Sleep Before 1 AM:** Still in beta testing.
+- [ ] **Read Documentation Before Coding:** Wontfix.
+
+  </div>
+</details>
+
+<br/>
+
 <img src="https://media.giphy.com/media/10JhviFuU2gWD6/giphy.gif" width="230" alt="Laughing in victory" />
 <img src="https://media.giphy.com/media/aNqEFrYVnsS52/giphy.gif" width="380" alt="Hoodie cat furiously coding before deadline" />
 
@@ -401,7 +488,7 @@ pie showData
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2400&pause=950&color=FF334F&center=true&vCenter=true&width=680&lines=Stay+curious.+Ship+fearlessly.+Hydrate+occasionally.;git+commit+-m+%22trust+the+process%22;System.out.println(%22Thanks+for+visiting!%22)%3B;No+.yml+files+were+needed+to+render+this+madness." alt="Animated closing terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=4500&pause=2200&color=FF334F&center=true&vCenter=true&width=680&lines=Stay+curious.+Ship+fearlessly.+Hydrate+occasionally.;git+commit+-m+%22trust+the+process%22;System.out.println(%22Thanks+for+visiting!%22)%3B;404+Sleep+Not+Found.+Keep+shipping." alt="Animated closing terminal" />
 
 <br/><br/>
 
