@@ -180,7 +180,7 @@ public class AayushRaj extends SoftwareEngineer {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⏱️ <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">TRACETIME (5⭐ Native Windows App)</a></h3>
+      <h3>⏱️ <a href="https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing">TRACETIME ( Native Windows App)</a></h3>
       <p>Zero-bloat native desktop digital wellbeing & usage tracker built with direct WinAPI foreground-window hooks and embedded SQLite telemetry.</p>
       <b>STACK:</b> <code>C</code> <code>C++</code> <code>WinAPI</code> <code>SQLite</code>
       <br/><br/>
