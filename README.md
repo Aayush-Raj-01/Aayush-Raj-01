@@ -1,9 +1,71 @@
 <img src="assets/header.svg" width="100%" alt="Aayush Raj: computer science student and developer focused on systems, backend and open source">
 
-I build native tools and backend services in **C++ and Java**, and fix bugs upstream: **merged pull requests in [Deno](https://github.com/denoland/deno/pull/37440), [moon](https://github.com/titon/moon/pull/2889) and [LanceDB](https://github.com/lancedb/lancedb/pull/7291)**.<br>
-SIH Finalist · 2× Hackathon Winner · Cybersecurity Quiz Winner
+## Computer science student · native C++ tools · Java backend services · open-source contributor
+
+I build native tools in **C++** and backend services in **Java**, and I fix bugs upstream — merged pull requests in [Deno](https://github.com/denoland/deno/pull/37440), [moon](https://github.com/titon/moon/pull/2889) and [LanceDB](https://github.com/lancedb/lancedb/pull/7291).
+
+**Smart India Hackathon Finalist · 2× Hackathon Winner · Cybersecurity Quiz Winner**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-f97316?style=flat-square)](https://aayushraj.dev) [![GitHub](https://img.shields.io/badge/GitHub-f97316?style=flat-square)](https://github.com/Aayush-Raj-01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-f97316?style=flat-square)](https://www.linkedin.com/in/aayush-raj-a70a63272/) [![Email](https://img.shields.io/badge/Email-f97316?style=flat-square)](mailto:aush110804@gmail.com) [![LeetCode](https://img.shields.io/badge/LeetCode-f97316?style=flat-square)](https://leetcode.com/u/RashmalaiOG/)
+
+---
+
+## What I can do for you
+
+- **Native C++ tooling** — chunked file partitioning with SHA-256 verification, and a Windows process-tree monitor backed by SQLite.
+- **Backend services** — Spring Boot + PostgreSQL real-time chat with STOMP over WebSocket and JWT; FastAPI analysis pipelines over image, video, audio and PDF input.
+- **Upstream fixes** — five merged pull requests across Deno, moon and LanceDB.
+
+---
+
+## Featured engineering
+
+### [GitDrive](https://github.com/Aayush-Raj-01/Gisto) · C++ file partitioning
+Splits large binary files into verifiable chunks. `C++17` `std::filesystem` `OpenSSL`
+
+- 20 MB chunks, streamed through a 1 MB buffer
+- SHA-256 digest per chunk, recorded with its size in a metadata manifest
+- Hierarchical part directories for large archives
+- **Status:** splitter implemented; reconstruction decoder in progress
+
+### [TraceTime](https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing) · Windows screen-time tracker
+A native process monitor with a desktop dashboard. `C++17` `Win32` `SQLite` `Electron` `React` `TypeScript`
+
+- Groups multi-process apps into one session by walking the process tree, guarding against PID reuse
+- Writes transactionally to SQLite in WAL mode
+- Merges overlapping intervals so parallel apps are not double-counted
+
+### [Annoyie](https://github.com/Aayush-Raj-01/Annoyie) · Student communication platform
+Real-time chat and marketplace for students. `Spring Boot` `Next.js` `PostgreSQL`
+
+- STOMP over WebSocket with JWT checked on connect
+- Year-group rooms enforced server-side at subscription
+- Email OTP sign-in flow, marketplace messaging, admin rate limiting
+
+### [GenAI Social Studio](https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail) · Media to social content
+Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js` `PyTorch`
+
+- Handles image, video, audio and PDF input
+- Uses Florence-2, EasyOCR, Whisper and YOLOv8, with a local LLM and Gemini
+- Unloads models after use to free GPU memory
+
+---
+
+## Open source
+
+Five merged pull requests across three projects:
+
+| Project | Merged pull request |
+|:--|:--|
+| Deno | [Allow `--env-file` / `--env` before the subcommand](https://github.com/denoland/deno/pull/37440) |
+| moon | [Expand env var globs in file groups](https://github.com/titon/moon/pull/2889) |
+| moon | [Treat empty variables as set in `${VAR-x}` and `${VAR+x}`](https://github.com/titon/moon/pull/2888) |
+| LanceDB | [List available vector columns on dimension mismatch](https://github.com/lancedb/lancedb/pull/7291) |
+| LanceDB | [Document POSIX filesystem requirements](https://github.com/lancedb/lancedb/pull/7282) |
+
+Also: [233 LeetCode solutions](https://github.com/Aayush-Raj-01/LeepCode-Problems) (count as of December 2026).
+
+---
 
 ## Technical arsenal
 
@@ -28,44 +90,7 @@ SIH Finalist · 2× Hackathon Winner · Cybersecurity Quiz Winner
 **Environments**<br>
 ![VS Code](https://img.shields.io/badge/VS%20Code-1c1c1c?style=flat-square) ![Android Studio](https://img.shields.io/badge/Android%20Studio-1c1c1c?style=flat-square&logo=androidstudio&logoColor=f97316)
 
-## Featured engineering
-
-### [GitDrive](https://github.com/Aayush-Raj-01/Gisto) · C++ file partitioning
-Splits large binary files into verifiable chunks. `C++17` `std::filesystem` `OpenSSL`
-- 20 MB chunks, streamed through a 1 MB buffer
-- SHA-256 digest per chunk, recorded with its size in a metadata manifest
-- Hierarchical part directories for large archives
-- **Status:** splitter implemented; reconstruction decoder in progress
-
-### [TraceTime](https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing) · Windows screen-time tracker
-A native process monitor with a desktop dashboard. `C++17` `Win32` `SQLite` `Electron` `React` `TypeScript`
-- Groups multi-process apps into one session by walking the process tree, guarding against PID reuse
-- Writes transactionally to SQLite in WAL mode
-- Merges overlapping intervals so parallel apps are not double-counted
-
-### [Annoyie](https://github.com/Aayush-Raj-01/Annoyie) · Student communication platform
-Real-time chat and marketplace for students. `Spring Boot` `Next.js` `PostgreSQL`
-- STOMP over WebSocket with JWT checked on connect
-- Year-group rooms enforced server-side at subscription
-- Email OTP sign-in flow, marketplace messaging, admin rate limiting
-
-### [GenAI Social Studio](https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail) · Media to social content
-Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js` `PyTorch`
-- Handles image, video, audio and PDF input
-- Uses Florence-2, EasyOCR, Whisper and YOLOv8, with a local LLM and Gemini
-- Unloads models after use to free GPU memory
-
-## Open source
-
-| Project | Merged pull request |
-|:--|:--|
-| Deno | [Allow `--env-file` / `--env` before the subcommand](https://github.com/denoland/deno/pull/37440) |
-| moon | [Expand env var globs in file groups](https://github.com/titon/moon/pull/2889) |
-| moon | [Treat empty variables as set in `${VAR-x}` and `${VAR+x}`](https://github.com/titon/moon/pull/2888) |
-| LanceDB | [List available vector columns on dimension mismatch](https://github.com/lancedb/lancedb/pull/7291) |
-| LanceDB | [Document POSIX filesystem requirements](https://github.com/lancedb/lancedb/pull/7282) |
-
-Also: [233 LeetCode solutions](https://github.com/Aayush-Raj-01/LeepCode-Problems) (count as of December 2026).
+---
 
 ## GitHub activity
 
@@ -77,6 +102,8 @@ Also: [233 LeetCode solutions](https://github.com/Aayush-Raj-01/LeepCode-Problem
 </p>
 
 <sub>Language chart: snapshot of my own lines in five project repositories, 29 December 2026. CSS, vendored and generated code excluded.</sub>
+
+---
 
 ## Now
 
