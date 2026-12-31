@@ -2,7 +2,9 @@
 
 <img src="assets/header.svg" width="100%" alt="Aayush Raj: computer science student and developer focused on systems, backend and open source">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=F97316&center=true&vCenter=true&width=720&lines=Computer+science+student;Native+tools+in+C%2B%2B+%C2%B7+Backend+services+in+Java;Merged+PRs+in+Deno%2C+moon+and+LanceDB;SIH+Finalist+%C2%B7+2%C3%97+Hackathon+Winner" alt="Typing animation: computer science student, native tools in C++, backend services in Java, merged PRs in Deno, moon and LanceDB">
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=900&color=F97316&center=true&vCenter=true&width=760&lines=Computer+science+student;Native+tools+in+C%2B%2B+%C2%B7+Backend+services+in+Java;Merged+PRs+in+Deno%2C+moon+and+LanceDB;SIH+Finalist+%C2%B7+2%C3%97+Hackathon+Winner" alt="Typing animation: computer science student, native tools in C++, backend services in Java, merged PRs in Deno, moon and LanceDB">
 
 <br>
 
@@ -20,9 +22,11 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
 ## whoami
+
+<img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="120" alt="Animated laptop">
 
 I build native tools in **C++** and backend services in **Java** — and I fix bugs in codebases other people ship.
 
@@ -30,8 +34,9 @@ Five pull requests merged upstream in [Deno](https://github.com/denoland/deno/pu
 
 - **Native C++ tooling** — chunked file partitioning with SHA-256 verification, and a Windows process-tree monitor backed by SQLite.
 - **Backend services** — Spring Boot + PostgreSQL real-time chat with STOMP over WebSocket and JWT; FastAPI analysis pipelines over image, video, audio and PDF input.
+- **Upstream fixes** — five merged pull requests across Deno, moon and LanceDB.
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
 ## Merged upstream
 
@@ -43,11 +48,11 @@ Five pull requests merged upstream in [Deno](https://github.com/denoland/deno/pu
 
 Also: [233 LeetCode solutions](https://github.com/Aayush-Raj-01/LeepCode-Problems) (count as of December 2026).
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## Native C++
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="28" alt="Gear"> Native C++
 
-### [GitDrive](https://github.com/Aayush-Raj-01/Gisto) · file partitioning
+#### [GitDrive](https://github.com/Aayush-Raj-01/Gisto) · file partitioning
 Splits large binary files into verifiable chunks. `C++17` `std::filesystem` `OpenSSL`
 
 - 20 MB chunks, streamed through a 1 MB buffer
@@ -55,34 +60,34 @@ Splits large binary files into verifiable chunks. `C++17` `std::filesystem` `Ope
 - Hierarchical part directories for large archives
 - **Status:** splitter implemented; reconstruction decoder in progress
 
-### [TraceTime](https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing) · Windows screen-time tracker
+#### [TraceTime](https://github.com/Aayush-Raj-01/Desktop-digital-wellbeing) · Windows screen-time tracker
 A native process monitor with a desktop dashboard. `C++17` `Win32` `SQLite` `Electron` `React` `TypeScript`
 
 - Groups multi-process apps into one session by walking the process tree, guarding against PID reuse
 - Writes transactionally to SQLite in WAL mode
 - Merges overlapping intervals so parallel apps are not double-counted
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## Backend and AI
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="28" alt="Rocket"> Backend and AI
 
-### [Annoyie](https://github.com/Aayush-Raj-01/Annoyie) · student communication platform
+#### [Annoyie](https://github.com/Aayush-Raj-01/Annoyie) · student communication platform
 Real-time chat and marketplace for students. `Spring Boot` `Next.js` `PostgreSQL`
 
 - STOMP over WebSocket with JWT checked on connect
 - Year-group rooms enforced server-side at subscription
 - Email OTP sign-in flow, marketplace messaging, admin rate limiting
 
-### [GenAI Social Studio](https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail) · media to social content
+#### [GenAI Social Studio](https://github.com/Aayush-Raj-01/Project-Gen-Ai-Socail) · media to social content
 Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js` `PyTorch`
 
 - Handles image, video, audio and PDF input
 - Uses Florence-2, EasyOCR, Whisper and YOLOv8, with a local LLM and Gemini
 - Unloads models after use to free GPU memory
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## Stack
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Toolbox.png" width="28" alt="Toolbox"> Stack
 
 <div align="center">
 
@@ -108,16 +113,15 @@ Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js`
 **AI/ML**<br>
 ![PyTorch](https://img.shields.io/badge/PyTorch-1c1c1c?style=flat-square&logo=pytorch&logoColor=f97316) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1c1c1c?style=flat-square&logo=scikitlearn&logoColor=f97316) ![Whisper](https://img.shields.io/badge/Whisper-1c1c1c?style=flat-square) ![YOLOv8](https://img.shields.io/badge/YOLOv8-1c1c1c?style=flat-square) ![Florence-2](https://img.shields.io/badge/Florence--2-1c1c1c?style=flat-square)
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## GitHub activity
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Bar%20Chart.png" width="28" alt="Chart"> GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aayush-Raj-01&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=f97316&icon_color=f97316&text_color=ffffff&border_color=2a2a2a" width="48%" alt="GitHub stats for Aayush-Raj-01">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aayush-Raj-01&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=f97316&text_color=ffffff&border_color=2a2a2a" width="48%" alt="Top languages by repository">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Aayush-Raj-01&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub trophies for Aayush-Raj-01">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aayush-Raj-01&theme=github_dark" width="100%" alt="GitHub profile summary for Aayush-Raj-01">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aayush-Raj-01&theme=github_dark" width="49%" alt="Repositories per language">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aayush-Raj-01&theme=github_dark" width="49%" alt="Most-commit language">
 
 <a href="https://github.com/Aayush-Raj-01"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Aayush-Raj-01&bg_color=0d0d0d&color=ffffff&line=f97316&point=ffffff&area=true&area_color=f97316&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="Recent contribution activity graph for Aayush-Raj-01; the profile page has the full calendar"></a>
 
@@ -128,9 +132,9 @@ Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js`
 
 <sub>Language chart: snapshot of my own lines in five project repositories, 29 December 2026. CSS, vendored and generated code excluded.</sub>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## LeetCode
+### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Light%20Bulb.png" width="28" alt="Bulb"> LeetCode
 
 <div align="center">
 
@@ -138,15 +142,15 @@ Team project; I wrote most of the backend analysis pipeline. `FastAPI` `Next.js`
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" alt="">
 
-## Now
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Wrench.png" width="26" alt="Wrench"> Now
 
 - **Building:** GitDrive reconstruction, TraceTime
 - **Exploring:** advanced C++, data structures and algorithms, backend engineering, Java and Spring Boot, open-source development, systems engineering
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=f97316&height=100&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=f97316&height=120&section=footer" width="100%" alt="">
 
 </div>
